@@ -12,7 +12,7 @@ gvutils is a node library of my utilities stuff that are useful across my projec
 
 ## Objects
 
-* screen
+* [screen](https://github.com/kalxasath/gvutils/wiki/Object-Screen)
 * * cls
 
 ## Functions
